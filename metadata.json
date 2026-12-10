@@ -1,0 +1,6 @@
+{
+  "name": "The Violet Garden",
+  "description": "A romantic interactive forest garden gift featuring lavender, tulips, a blooming floral transition, ambient music, and personal surprise keepsakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
